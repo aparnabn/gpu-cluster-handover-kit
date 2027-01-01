@@ -94,6 +94,7 @@ ARCHITECTURE.md     stages, gating, evidence pipeline
 
 ## Engineering notes
 
+- [ARCHITECTURE.md](ARCHITECTURE.md): stages, gating and evidence pipeline.
 - [What broke and how I fixed it](WHAT_BROKE.md): real failures, root causes, fixes and the tests that keep them fixed.
 
 ## License
