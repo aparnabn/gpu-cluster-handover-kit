@@ -1,0 +1,21 @@
+# Never commit evidence, reports or real config
+evidence/
+reports/
+results/
+*.tar.gz
+*.tgz
+*.zip
+*.pdf
+*.xlsx
+.env
+.env.*
+config/*.env
+!config/*.env.example
+config/serials/
+__pycache__/
+*.py[cod]
+*.log
+!.env.example
+*.pyc
+.venv/
+.DS_Store
